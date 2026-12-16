@@ -1,19 +1,6 @@
-# Parts (planned)
+# Parts details
 
-Nothing on this list has been ordered or tested through this repository. Prices and stock change; check before buying.
-
-| Part | Qty | Link | Compatibility notes |
-|---|---|---|---|
-| STM32 NUCLEO-F446RE | 2 | [st.com](https://www.st.com/en/evaluation-tools/nucleo-f446re.html) | One logger, one bench sender. Built-in CAN controller, but no transceiver. Programs and talks to the laptop over USB Mini-B. Check that the pin headers are fitted. |
-| Waveshare SN65HVD230 CAN board | 2 | [product](https://www.waveshare.com/sn65hvd230-can-board.htm), [wiki](https://www.waveshare.com/wiki/SN65HVD230_CAN_Board), [schematic](https://files.waveshare.com/upload/c/c5/SN65HVD230-CAN-Board-Schematic.pdf), [TI datasheet](https://www.ti.com/lit/ds/symlink/sn65hvd230.pdf) | Runs on 3.3 V, like the Nucleo. See the board details below. |
-| USB CAN adapter (bench witness) | 1 | [CANable project](https://canable.io/) | Must run in **normal** mode on the bench, so it acknowledges frames, with its own termination **off**. Confirm it works with macOS before buying. canable.io would not load during the 2026-12-16 check. Bench only. |
-| Logic analyzer, 8 channels | 1 | Any model supported by [PulseView](https://sigrok.org/wiki/PulseView) | Shows the logger's transmit input staying high, and the bit timing. |
-| Diagnostic port breakout | 1 | See the options below | Vehicle step only, after the bench passes. |
-| 10 kΩ resistor | 1 | Any | Holds the logger transceiver's transmit input high. |
-| Twisted pair wire, about 30 cm | 1 | Any | Bench bus (CAN-H and CAN-L), plus one ground wire. |
-| Jumper wires and breadboard | 1 set | Any | Nucleo headers to the transceiver's 4-pin header. |
-| USB-C to USB Mini-B cable | 2 | Any | One per Nucleo. |
-| USB hub | maybe | Any | Sender, logger, adapter and analyzer may all need the Mac at once. |
+The parts list, with dated price estimates and links, is in the [README](../README.md#parts-tools-and-supplies). This page keeps the details that matter for wiring. Nothing here has been ordered or tested through this repository.
 
 ## Waveshare board details
 
